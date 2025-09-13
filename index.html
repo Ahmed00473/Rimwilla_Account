@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rimwilla-Accounts</title>
+
+  <!-- خطوط -->
+  <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700&family=Boldonse&family=DM+Serif+Text:ital@0;1&family=Mirza:wght@400;500;600;700&family=Playpen+Sans+Arabic:wght@100..800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg: #FF90BB;
+      --card: #0f1620;
+      --accent: #e94f37;
+      --muted: #9aa3ad;
+      --glass: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: "Playpen Sans Arabic", "Mirza", "DM Serif Text", "Boldonse", system-ui, sans-serif;
+      background: linear-gradient(180deg,var(--bg), #071018 120%);
+      color:#e6eef6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:24px;
+    }
+    .wrap{max-width:1100px;margin:0 auto}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo img {
+      width:80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .site-title{line-height:1}
+    .site-title h1{margin:0;font-size:30px;font-family:"DM Serif Text", serif}
+    .site-title p{margin:0;color:black;font-size:15px;font-family:"Mirza", sans-serif}
+    nav{display:flex;gap:12px;align-items:center}
+    nav a{color:white;text-decoration:none;padding:8px 12px;border-radius:8px}
+    nav a.cta{background:#FFC1DA;color:black;font-weight:700;font-family:"Mirza", sans-serif}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:20px;align-items:center;margin-bottom:28px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;padding:20px;box-shadow: 0 8px 30px rgba(2,6,12,0.6)}
+    .hero-left h2{margin:0 0 12px 0;font-size:28px;color:#FFC1DA;font-family:"Playpen Sans Arabic", cursive}
+    .hero-left p{margin:0 0 18px}
+    .buttons{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{padding:12px 16px;border-radius:10px;background:;border:1px solid rgba(255,255,255,0.06);color:inherit;cursor:pointer}
+    .btn.primary{background:#FF90BB;border:none;color:white;font-weight:800}
+    .preview{height:280px;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.35)), url('placeholder.jpg') center/cover no-repeat}
+    .preview .overlay-text{background:rgba(0,0,0,0.45);padding:10px 14px;border-radius:8px;font-weight:700}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    .feature{background:var(--glass);border-radius:10px;padding:14px;min-height:88px}
+    .feature h4{margin:0 0 6px 0;font-size:14px}
+    .feature p{margin:0;color:var(--muted);font-size:13px}
+    footer{margin-top:28px;color:var(--muted);font-size:13px;text-align:center}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.features{grid-template-columns:repeat(2,1fr)}.preview{height:220px}}
+    @media (max-width:520px){.features{grid-template-columns:1fr}.logo{width:52px;height:52px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">
+          <img src="https://yt3.googleusercontent.com/TTXV8ILPaZMapJUQaP2sURNHZR65f0nxRFf4OO0QlFe1QQO_bb6oD4IeZ_Xcp3XwVfSYkxKTpkw=s160-c-k-c0x00ffffff-no-rj" alt="Logo">
+        </div>
+
+        <div class="site-title">
+          <h1>𝐫𝐢𝐦𝐰𝐢𝐥𝐥𝐚</h1>
+          <p>اشتركو في قنواتي | Subscribe to my channels.</p>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#features">عني</a>
+        <a href="#download" class="cta">تواصل معي</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero card">
+        <div class="hero-left">
+          <h2>عني</h2>
+          <p>🎤 فيتيوبر مصرية × مدبلجة × رسامة 🧁
+🎮 محتوى متنوع: دبلجة | ألعاب | رسم | ميمز
+🍭 مع سكاكري الحلوين بنصنع الضحكة دايمًا 💕
+
+📌 متنسوش تتابعوني على كل منصاتي 🍬
+📌 وانضموا لسيرفر الديسكورد 🍭
+ Rimwilla | ريمويلا 🎀</p>
+
+          <div class="buttons">
+            <button class="btn primary" id="main-action">متابعة</button>
+          </div>
+
+          <div class="features">
+            <a class="feature" href="http://www.youtube.com/@vt.rimwilla" target="_blank">
+              <img src="https://www.svgrepo.com/download/473495/youtube.svg" alt="YouTube" style="width:100%; max-height:60px; object-fit:contain;">
+            </a>
+
+            <a class="feature" href="https://www.tiktok.com/@vt.rimwilla?is_from_webapp=1&sender_device=pc" target="_blank">
+              <img src="https://www.svgrepo.com/download/473806/tiktok.svg" alt="TikTok" style="width:100%; max-height:60px; object-fit:contain;">
+            </a>
+
+            <a class="feature" href="https://www.instagram.com/vt.rimwila?igsh=Z2trcnNxZml1OWJ0" target="_blank">
+              <img src="https://www.svgrepo.com/download/494344/instagram.svg" alt="Instagram" style="width:100%; max-height:60px; object-fit:contain;">
+            </a>
+          </div>
+        </div>
+
+        <aside class="preview" aria-hidden="true">
+          <img src="https://yt3.ggpht.com/k-_w7D2ANB2aNqvKPlr9yg-WlnyksssUx5fcCSyMhRBIvkKeENEQK1y29t_NNp4JdEGkvddSi82B4g=s1024-c-fcrop64=1,00002aaaffffd554-rw-nd-v1" alt="Preview" style="width:100%; height:100%; object-fit:cover; border-radius:12px;">
+        </aside>
+      </section>
+
+    
+          </a>
+        </div>
+
+<section id="download" class="card" style="margin-top:18px">
+  <h3 style="margin-top:0">تواصل معي</h3>
+  <p style="color:var(--muted)">للتواصل مع السكاكر🍭</p>
+
+  <div style="margin-top:12px; display:flex; gap:14px; flex-wrap:wrap; align-items:center;">
+    <a href="https://discord.gg/54Tpcme8d4" target="_blank">
+      <img src="https://www.svgrepo.com/download/362651/discord-logo-bold.svg" 
+           alt="Discord" style="width:60px; height:60px; object-fit:contain;">
+    </a>
+
+    <a href="https://t.me/vt_rimwila" target="_blank">
+      <img src="https://www.svgrepo.com/download/447118/telegram-fill.svg" 
+           alt="Telegram" style="width:60px; height:60px; object-fit:contain;">
+    </a>
+  </div>
+
+  <!-- النص الجديد تحت اللوجوهات -->
+  <p style="margin-top:10px; color:#FFC1DA; font-weight:600; text-align:center;">
+    ✨ انضموا لسيرفر الديسكورد علشان الفعاليات ✨
+  </p>
+</section>
+
+</section>
+
+      </section>
+    </main>
+
+    <footer>
+      برمجة [EDIT-X]
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('main-action').addEventListener('click', function(){
+      alert('تم الضغط على الزر الرئيسي');
+    });
+  </script>
+</body>
+</html>
